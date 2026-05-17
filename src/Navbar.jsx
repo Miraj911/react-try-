@@ -1,12 +1,13 @@
 function Navbar() {
   return (
     <nav className="navbar">
-      <h1>MySite</h1>
+      <h1>new MySite version 2</h1>
 
       <ul>
-        <li>Home</li>
-        <li>About</li>
-        <li>Contact</li>
+        <li>New Home</li>
+        <li>New About</li>
+        <li>New Contact</li>
+
       </ul>
     </nav>
   );
